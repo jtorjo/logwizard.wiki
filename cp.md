@@ -27,7 +27,7 @@ At the core of LogWizard is the concept of a View. The View is just what the nam
 
 As you get used to LogWizard, you'll use the color filter more and more - it's sooo powerful! And as you'll see, editing/adding/removing filters is easy, thus you can tweak colors on/off as your application gets developed. 
 
-What's more important is that as your focus changes, your Views don't have to get lost. Say you move to work on a different module of your application. Leave your existing Filter as is (maybe you'll need it later!), create a new Filter with what interests you at this time - and go from there.
+What's more important is that as your focus changes, your Views don't have to get lost. Say you move to work on a different module of your application. Leave your existing View as is (maybe you'll need it later!), create a new View with what interests you at this time - and go from there.
 
 You can also create Views for rare-occuring events - just so that you are notified if they ever happen. This is a very important feature. For example, I have View that shows me User-Interface Notifications, Errors, and Fatal Errors. When I open a log from a customer, the first thing I look at is - how many lines are in that view? If too many, that's the first thing I check.
 
