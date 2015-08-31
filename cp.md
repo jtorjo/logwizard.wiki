@@ -78,22 +78,22 @@ Condition lines are like this:
 $[part-of-line] [condition] [text]
 
 $[part-of-line] can be any of :
-$level - the category of the message (such as, INFO, DEBUG, ERROR, etc)
-$msg - the message 
-$file - the file where the message was logged from (only if you're logging this)
-$func - the function where the message was logged from (only if you're logging this) 
-$class - the class where the message was logged from (only if you're logging this)
-$ctx1, $ctx2, $ctx3 - extra context (depending on your log, you can decide to log extra information, such as - the module where the message is coming from)
+- $level - the category of the message (such as, INFO, DEBUG, ERROR, etc)
+- $msg - the message 
+- $file - the file where the message was logged from (only if you're logging this)
+- $func - the function where the message was logged from (only if you're logging this) 
+- $class - the class where the message was logged from (only if you're logging this)
+- $ctx1, $ctx2, $ctx3 - extra context (depending on your log, you can decide to log extra information, such as - the module where the message is coming from)
 
 [condition] is any of:
-= - matches if it's equal to the given text
-!= - matches if it's not equal to the given text
-startswith - matches if it starts with the given text
-!startswith - matches if it doesn't start with the given text
-contains - matches if it contains the given text
-!contains - matches if it doesn't contain the given text
-any - matches if the text contains any of the subexpressions in the given text. Each subexpression is separated by "|". Example: $msg any Kaspersky|Norton|Avg
-none - matches if the text contains none of the subexpressions in the given text. Each subexpression is separated by "|". Example: $msg none Kaspersky|Norton|Avg
+- = - matches if it's equal to the given text
+- != - matches if it's not equal to the given text
+- startswith - matches if it starts with the given text
+- !startswith - matches if it doesn't start with the given text
+- contains - matches if it contains the given text
+- !contains - matches if it doesn't contain the given text
+- any - matches if the text contains any of the subexpressions in the given text. Each subexpression is - separated by "|". Example: $msg any Kaspersky|Norton|Avg
+- none - matches if the text contains none of the subexpressions in the given text. Each subexpression is separated by "|". Example: $msg none Kaspersky|Norton|Avg
 
 Extra information lines:
 - color fg [bg]
@@ -103,10 +103,10 @@ The color line specifies what color to apply if the filter matches. The colors a
 
 By default, the filter is case-sensitive. If you want it to be case-insensitive, just add a line saying 'case-insensitive'.
 
-Example:
-case-insensitive
-$msg contains kaspersky
-$msg startswith process
+Example:  
+case-insensitive  
+$msg contains kaspersky  
+$msg startswith process  
 color green
 
 This will create a case-insensitive filter that matches all lines that start with 'process' and contain 'kaspersky'. It will show all lines matching it in green color.
