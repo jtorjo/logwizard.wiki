@@ -10,7 +10,7 @@ The first thing we wanted was to identify common issues/problems at the blink of
 
 The second thing was the exact opposite - if there are some issues that should never happen but did, we would want to know about it as well - once again, instantly.
 
-**todo-picture**
+![Common vs Uncommon](https://github.com/jtorjo/logwizard/blob/master/images/cp/11.jpg)
 
 ## Logging - as much as possible
 
