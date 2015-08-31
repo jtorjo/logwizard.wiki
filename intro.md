@@ -1,3 +1,5 @@
+# LogWizard  - Introduction
+
 Here are a few things to get you started. When you first run the LogWizard setup, you're greeted with this:
 
 ![Start](https://github.com/jtorjo/logwizard/blob/master/images/00_firsttime.jpg)
