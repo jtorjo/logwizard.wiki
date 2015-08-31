@@ -6,7 +6,11 @@ I created LogWizard to help anyone that really needs to deal with logs in order 
 
 My team and I have created a rather large piece of software that is running on thousands of machines every day. Our customers, when they encounter an issue, send us their logs. The software is pretty big, we run 10+ threads, we log a lot of information, and parsing through it is pretty complex. Focusing on a certain issue (the customer's) has always been rather complicated. 
 
+The first thing we wanted was to identify common issues/problems at the blink of an eye - open the log, and have some crafted views that would show us instantly details if and when a common issue occurred.
 
+The second thing was the exact opposite - if there are some issues that should never happen but did, we would want to know about it as well - once again, instantly.
+
+**todo-picture**
 
 ## Logging - as much as possible
 
