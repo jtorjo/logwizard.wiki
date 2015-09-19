@@ -2,19 +2,18 @@
 
 At this time, the Hotkeys can not be changed. They are as follows
 
-**Navigating witin the current pane:**
-- Ctrl-[right-arrow], Ctrl-[left-arrow] - Move between views (tabs)
-- Home, End, PgUp, PgDown, Up-arrow, Down-arrow - Move within the current view (tab). These work no matter what control has focus.
-- Ctrl-[up-arrow], Ctrl-[down-arrow] - scroll up/down
+## Navigating witin the current pane:
+- **Ctrl-[right-arrow], Ctrl-[left-arrow]** - Move between views (tabs)
+- **Home, End, PgUp, PgDown, Up-arrow, Down-arrow** - Move within the current view (tab). These work no matter what control has focus.
+- **Ctrl-[up-arrow], Ctrl-[down-arrow] **- scroll up/down
 
 
-Navigating within panes:
+## Navigating within panes:
 Tab/Shift-Tab
-- navigates within the important panes. There are 3 important panes, 
-  not all of them may be visible at a given time:
-  The Filter Pane (left-most pane) - you can toggle it on/off
-  The Views Pane - this shows all the views for the current log file (can NOT be hidden)
-  The Full Log Pane (right-most pane) - you can toggle it on/off
+- navigates within the important panes. There are 3 important panes, not all of them may be visible at a given time:
+* The Filter Pane (left-most pane) - you can toggle it on/off
+* The Views Pane - this shows all the views for the current log file (can NOT be hidden)
+* The Full Log Pane (right-most pane) - you can toggle it on/off
 
 
 Searching:
