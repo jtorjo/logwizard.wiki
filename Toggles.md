@@ -25,14 +25,14 @@ I've created these toggles to give you the most flexibility - to maximize your v
 Here are all the toggles:
 - **Current View** - Toggle Current View Pane on/off. Note that at least one of the Current View/Full Log panes will always be visible.
 - **Full Log** - Toggle Full Log Pane on/off. Note that at least one of the Current View/Full Log panes will always be visible.
-- **Table Header** - toggles the Header (which shows the columns) on/off
-- **View Tabs** - toggles showing the Tabs on/off. You can of course toggle them off to save some space. If you toggle them off, the name of the current view is shown in the Header (in the Message column).
-- **Title** - toggles the Title + lower buttons + history on/off (again, to save space)
-- **Status** - toggles the Status information on/off. Usually you see here information about the current log, when it's loading, filters, searches. If there's an error, and you have it toggled off, it will toggle itself back on temporarily - so you can read the error.
-- **Filter Pane** - 
-- **Notes Pane**
-- **Source Pane**
-- **Topmost**
-- **Details**
+- **Table Header** - Toggles the Header (which shows the columns) on/off
+- **View Tabs** - Toggles showing the Tabs on/off. You can of course toggle them off to save some space. If you toggle them off, the name of the current view is shown in the Header (in the Message column).
+- **Title** - Toggles the Title + lower buttons + history on/off (again, to save space)
+- **Status** - Toggles the Status information on/off. Usually you see here information about the current log, when it's loading, filters, searches. If there's an error, and you have it toggled off, it will toggle itself back on temporarily - so you can read the error.
+- **Filter Pane** - Toggles the Filter Pane on/off. If turned on, it enables you to edit the filters for the current view.
+- **Notes Pane** - Toggles the Notes Pane on/off. If turned on, you can write notes on log lines (in case you spot problems). Several people can write notes on a specific log, and notes are automatically merged.
+- **Source Pane** - Toggles the Source pane on/off.
+- **Topmost** - Toggles whether LogWizard is top-most or not
+- **Details** - Toggles the Details pane. Not implemented at this time.
 
 
