@@ -64,6 +64,7 @@ Also, remember that all hotkeys use the _Alt_ key.
 - **Ctrl-O** - Open Existing view in Windows Explorer
 - **Ctrl-P** - Open the Preferences Window
 - **Ctrl-H** - Toggle History dropdown (show/hide the history of all loaded logs)
+- **Ctrl-E** - Export Log + Notes (to .LogWizard file)
 - **F5** - Refresh current view
 
 
