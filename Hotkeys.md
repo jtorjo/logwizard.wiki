@@ -28,8 +28,8 @@ At this time, the Hotkeys can not be changed. They are as follows:
 - **Ctrl-G** - Allows going to a the closest line or time. Allows for offsets (+/-) to make the distance relative to your selected line, such as +10 (add ten lines), -1:10:05 (before 1h 10mins 5 secs), +7m (add 7 minutes), etc.
   
 ## Clipboard:
-- **Ctrl-C** - Copies current line(s) to clipboard (excluding date/time, level, etc.)
-- **Ctrl-Shift-C** - Copies full line(s) to clipboard (including date/time, level, etc.)
+- **Ctrl-C** - Copies full line(s) to clipboard (including date/time, level, etc.)
+- **Ctrl-Shift-C** - Copies current line(s) to clipboard (excluding date/time, level, etc.)
 
 Note that you can select several consecutive lines for copying them to clipboard.
 
