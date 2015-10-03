@@ -25,9 +25,9 @@ $part-of-line can by any of:
 
 The start and end can be any of:
 
-- a number (the index in line where the part-of-line starts or ends)
-- a string (where the part-of-line starts or ends). It is not considered part of the message.
-- '' (the empty string). Means, continue from where you are now (see the last example)
+- a `number` (the index in line where the part-of-line starts or ends)
+- a `string` (where the part-of-line starts or ends). It is not considered part of the message.
+- `''` (the empty string). Means, continue from where you are now (see the last example)
 
 Examples:
 
