@@ -3,7 +3,7 @@
 At this time, the Hotkeys can not be changed. They are as follows:
 
 ## Navigating witin the current pane
-- **Ctrl-[right-arrow], Ctrl-[left-arrow]** - Move between views (tabs)
+- **Ctrl-Tab, Ctrl-Shift-Tab** - Move between views (tabs)
 - **Home, End, PgUp, PgDown, Up-arrow, Down-arrow** - Move within the current view (tab). These work no matter what control has focus.
 - **Ctrl-[up-arrow], Ctrl-[down-arrow]** - scroll up/down
 - **Shift-[up-arrow], Shift-[down-arrow]** - multi select lines
