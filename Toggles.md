@@ -33,6 +33,6 @@ Here are all the toggles:
 - **Notes Pane** - Toggles the Notes Pane on/off. If turned on, you can write notes on log lines (in case you spot problems). Several people can write notes on a specific log, and notes are automatically merged.
 - **Source Pane** - Toggles the Source pane on/off.
 - **Topmost** - Toggles whether LogWizard is top-most or not
-- **Details** - Toggles the Details pane. Not implemented at this time.
+- **Details** - Toggles the Details pane. The Details pane is a place where you can see more information about the current log message. You can hide columns that are too big to see in the View, and show them in the Details pane. Also, note that it's totally ok to have a certain column both in the View and in the Details pane. The awesome thing about this is you can easily edit what gets shown here, and you can have several "Details" templates, and switch between them.
 
 
