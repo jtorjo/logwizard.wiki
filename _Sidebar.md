@@ -1,0 +1,6 @@
+* [Home](Home)
+* [Filters Syntax](Filters)
+* [Hotkeys](Hotkeys)
+* [Screenshots](Screenshots)
+* [Log Syntax](Syntax)
+* [Show/Hide Information](Toggles)
