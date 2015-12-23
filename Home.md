@@ -6,6 +6,8 @@
 
 I created **LogWizard** to help anyone that really needs to deal with logs, in order to _hunt down bugs and/or issues that happen somewhere else_ (read = at customer site).
 
+My focus has been on ease of use from the get go. When using LogWizard, most things should be easy. In case they're not - I've done something wrong :) Let me know!
+
 ***
 
 Read about **LogWizard** on on <a href="http://www.codeproject.com" target="_blank">CodeProject</a> : 
