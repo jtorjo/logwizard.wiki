@@ -1,4 +1,7 @@
 * [Home](Home)
+* [Introduction - on Codeproject](http://www.codeproject.com/Articles/1023815/LogWizard-a-Log-Viewer-that-is-easy-and-fun-to-use)
+* [Filtering Logs - on Codeproject](http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out)
+* [Creating/Sharing Notes - on Codeproject](http://www.codeproject.com/Articles/1039389/LogWizard-Talk-About-your-Logs)
 * [Filters Syntax](Filters)
 * [Hotkeys](Hotkeys)
 * [Screenshots](Screenshots)
