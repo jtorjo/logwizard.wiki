@@ -25,7 +25,7 @@ Here are some of LogWizard's features:
 - **Easy to switch** between logs (all logs you open are kept in History. Switching between them is bliss - **Ctrl-H**).
 - **Show me as much information as possible**. In other words, once I have defined my filters, I want to forget about them, and see the _Views_ that they produce, uncluttered by anything else.
 - **Ease of use** - once you've set up your filters, getting to the information you care about should be a piece of cake!
-- **Hotkeys! Hotkeys! Hotkeys!** I'm a developer - mouse is too slow. I want to switch between views/logs/ toggle views on/off, whatever - just with [Hotkeys](../Hotkeys).
+- **Hotkeys! Hotkeys! Hotkeys!** I'm a developer - mouse is too slow. I want to switch between views/logs/ toggle views on/off, whatever - just with [Hotkeys](Hotkeys).
 - **Real-time monitoring** - drag and drop a file, and monitor it live, as your program is writing to it
 - **View Summary** - show me how many lines a certain view has. For example, I have View that shows me notifications, errors, and fatal errors. When I open a log, the first thing I check is - how many lines are in that view? If too many, that's the first View I look at.
 - **Remember my settings**. I don't want to have to specify the same thing twice. Once - then reuse it for as many logs as you want!
