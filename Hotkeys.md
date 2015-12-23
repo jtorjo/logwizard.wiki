@@ -82,8 +82,9 @@ For the purpose of Saving/Toggling positions, the "position" now encompases:
 
 By default, you're in the "Default" position (you can also call it, position zero). Anything you do is automatically saved.
 
-At any time, you can switch to another to another position (1 to 5). To switch to another position, press **Ctrl-1** to **Ctrl-5**. To switch back to the default position (position zero), just press the hotkey again.
+At any time, you can switch to another to another position (1 to 9). To switch to another position, press **Ctrl-1** to **Ctrl-9**. To switch back to the default position (position zero), just press the hotkey again.
 
-When going to position 1-5:
+When going to position 1-9:
 - If you're going there for the first time, the existing position is copied. This works even if you're in another position. So, if you're going to position 2, and you were in the default position, the default position is copied into position 2. If you're going into position 2 from position 1, the position 1 is copied into position 2.
-- From there on, anything you do is saved within this position. To go back to the default position, just press the **Ctrl-1** to **Ctrl-5** hotkey again.
+- From there on, anything you do is saved within this position. To go back to the default position, just press the **Ctrl-1** to **Ctrl-9** hotkey again.
+- Note that in the `Status pane` (**Ctrl-S**), if you're in a Custom location, LogWizard will show you that in the status message
