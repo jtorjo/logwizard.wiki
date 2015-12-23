@@ -38,7 +38,7 @@ There's more:
 - **Go to Line/Time** - with a twist! It allows offsets, and understands lots of time formats! Just hit **Ctrl-G**, and enjoy!
 - **Clipboard-Friendly** - select several rows, press **Ctrl-C** or **Ctrl-Shift-C**, and they are copied to clipboard, preserving the _colors!_
 - **Details pane** - If you have lots of columns, or multi-line columns, or both, we have a Details pane (**Ctrl-D**). You can choose what gets shown there so that it doesn't clog your main View!
-- **Show me just what I want** - Yes, we have lots of [Toggles](../Toggles)! You can toggle information on/off - so that you get the most of your screen! You can toggle on/off the Details pane - so that it's shown only when you need it. Same for the Filters pane (where you edit your filters) - which most of the time, you want it hidden. There are plenty more you can show/hide, so that you get as much information as possible!
+- **Show me just what I want** - Yes, we have lots of [Toggles](Toggles)! You can toggle information on/off - so that you get the most of your screen! You can toggle on/off the Details pane - so that it's shown only when you need it. Same for the Filters pane (where you edit your filters) - which most of the time, you want it hidden. There are plenty more you can show/hide, so that you get as much information as possible!
 
 I welcome any feedback you may have, and any suggestions are welcome as well. 
 
