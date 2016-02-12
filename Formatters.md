@@ -65,7 +65,53 @@ Here are the available Formatters you can use:
 * `picture` : transform information info pretty pictures
 * `stack_trace` and `xml` - not implemented yet. Let me know if you wish some cool formatting of your own.
 
+### .format properties
+
+Any property name that ends in format has an easy and flexible syntax: `a/b/c...` It specifies some formatting to be applied to some text.
+
+`a`, `b`, `c`, can be any of:
+* **bold**, **italic**, **underline** - make the font bold, italic or underline
+* **darker**, **lighter** - make the foreground color a bit darker or lighter
+* **darker-bg**, **lighter-bg** - make the background color a bit darker or lighter
+* **#color** - set the color. If it's the first occurrence, it's the foreground. The second occurrence is the background. To force a color to be background, just add an extra #, like **##color**
+* **font name**
+* **font size**
+
+Examples:
+* `darker/12/italic` - format the text italic, 12pt, and darker than is (relative to how the normal color would be)
+* `tahoma/9/red` - make the text red, 9pt, Tahoma
+* `arial/11/darker/italic` - make the text Arial, 11pt, italic and darker than it would b
+### .color properties
+
+When a property relates to the color, here's how you can specify the value:
+* known-color - we have some regular known colors, such as red, blue, green, cyan, yellow. They can also be prefixed by `dark` or `light`, such as darkred, lightblue
+* #rrggbb - specify the color in Hexa, red-green-blue
+* ##rrggbb - this specifies the color is meant to be the background
+
+Examples:
+* `red`
+* `lightblue`
+* `#FF00BB`
+* `##CC00BB`
+
 ### format
+
+`multiline.multi=0 or 1`
+`multiline.separator`
+`multiline.alternate_format`
+`multiline.separator_format`
+
+
+`all.`
+
+`date.`
+`time.`
+`compare-n`
+`number`
+`alternate`
+`regex`
+`abb`
+
 
 ### cell
 
