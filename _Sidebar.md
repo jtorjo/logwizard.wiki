@@ -7,3 +7,4 @@
 * [Screenshots](Screenshots)
 * [Log Syntax](Syntax)
 * [Show/Hide Information](Toggles)
+* [Column Formatting Syntax](Formatters)
