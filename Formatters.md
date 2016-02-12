@@ -80,7 +80,8 @@ Any property name that ends in format has an easy and flexible syntax: `a/b/c...
 Examples:
 * `darker/12/italic` - format the text italic, 12pt, and darker than is (relative to how the normal color would be)
 * `tahoma/9/red` - make the text red, 9pt, Tahoma
-* `arial/11/darker/italic` - make the text Arial, 11pt, italic and darker than it would b
+* `arial/11/darker/italic` - make the text Arial, 11pt, italic and darker than it would be
+
 ### .color properties
 
 When a property relates to the color, here's how you can specify the value:
@@ -94,25 +95,112 @@ Examples:
 * `#FF00BB`
 * `##CC00BB`
 
+***
+
+### cell
+
+Applies all formatting to the whole cell:
+* `format=<format>` - applies this format to the whole cell
+* `selection=<image>` - shows an image on the row that contains the selection
+* `bookmark=<image>` - shows an image on the row that contains a bookmark
+* `align=<alignment>` - aligns the text (+ image). Possible values: `left`, `center`, and `right`
+
+Example:
+
+	format=courier new/#800000/#F0F0F0
+	align=right
+	selection=icons\arrow4.png
+	bookmark=icons\bookmark8.png
+
+***
+
 ### format
 
-`multiline.multi=0 or 1`
-`multiline.separator`
-`multiline.alternate_format`
-`multiline.separator_format`
+**Multiline formatting**
+* `multiline.multi=0 or 1` (defaults to 0). If 1 (on), in case the text contains several lines, they are shown on a single line, so that you see as much info as possible.
+* `multiline.separator=<separator-char>` - how to separate each line, when showing several lines
+* `multiline.separator_format=<format>` - how to format the separator, to easily see where each line is
+* `multiline.alternate_format=<format>` - how to show each alternate line, in order to easily differentiate between them
 
+Example:
 
-`all.`
+	multiline.multi=1
+	multiline.alternate_format=lighter
+	multiline.separator=|
+	multiline.separator_format=blue
 
-`date.`
-`time.`
-`compare-n`
-`number`
-`alternate`
+**Full Cell formatting**
+
+* `all.format=<format>` - applies formatting to all cell
+* `all.selection=<image>` - shows an image for the row that contains the selection
+* `all.bookmark=<image>` - shows an image for the row that contains a bookmark
+
+**Time-formatting** - this only applies to date/time columns (it's ignored for the other columns)
+
+* `time.show_diff=0 or 1` (default=1). If 1, it will always show difference between this and the previous row, so that you very easily see what changed. This is an awesome way to find out what changes from row to row
+* `time.format=<format>` - formatting to be applied to the time.
+* `time.light=<color>` - Only useful when `show_diff=1`. What color to use for showing what's same as previous time
+* `time.format_time` - how to show the time, a' la' C#'s custom date/time formatting
+
+Example:
+
+	time.format=courier new/blue/bold
+	time.format_time=MM/dd HH:mm:ss,fff
+	time.light=#adc7e8
+
+**Format numbers**
+
+* `number.base=2 or 8 or 10 or 16` (default=10). In what base to show the numbers. 
+* `number.pad=<padding>` - how to pad the numbers (only when base is 10).
+* `number.color=<color>` - the color for showing the numbers
+* `number.look_for_hex=1 or 0` (default=1) - if 1, we also look for hexadecimal numbers (in order to print them in a different color)
+
+Example:
+
+	number.color=darkred
+
+**Alternate background**
+
+* `alternate.row_count=<rows>` - how many consecutive rows to paint in a certain color. If 1, paint one row in one color, the other one in the alternate color and so on. If 5, paint 5 rows in one color, the next 5 rows in the alternate color, and so on.
+* `alternate.color=<color>` - the alternate color
+
+Example:
+
+	alternate.row_count=5
+	alternate.color=#fbfdf9
+
+**Regex Formatting**
+
 `regex`
+
+**Abbreviations**
+
 `abb`
 
 
-### cell
+**Compare a number** against one or several values, and based on that, select its color
+
+* `compare-n.where=before*after`
+* `compare-n.value=int or double` (default=int). What the number is - integer, or double
+* `compare-n.compare=value,format-less,format-equal,format-greater` - compares number against value. If less, apply the first formatting. If equal, apply middle formatting. If greater, apply last formatting.
+* `compare-n.compare2=value,format-less,format-equal,format-greater` - same as above, you can compare the original number against several values
+* `compare-n.compare3=value,format-less,format-equal,format-greater` - same as above, you can compare the original number against several values
+* ... - you can compare against as many values as you wish
+
+Example:
+
+	compare-n.where=time*ms
+	compare-n.compare=100,green,yellow,orange
+	compare-n.compare=200,,,red
+	compare-n.compare=400,,,bold
+
+This will look for numbers like 'time 93 ms', 'time 352 ms'. Numbers:
+- less than 100 are shown in green
+- 100 is shown yellow
+- between 100-200 are shown in orange
+- between 200-400 are shown in red
+- higher than 400 are shown in red / bold
+
+***
 
 ### picture
