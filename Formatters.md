@@ -26,11 +26,6 @@ The `column name` is what the name says - the name of the column:
 
 ### Syntax Example
 
-	[line]
-	cell
-	format=courier new/#800000/#F0F0F0
-	align=right
-	
 	[all]
 	format
 	time.format_time=MM/dd HH:mm:ss,fff
@@ -40,16 +35,11 @@ The `column name` is what the name says - the name of the column:
 	number.color=darkred
 	regex.expr=(?<=\[).*(?=\])|(?<=\().*(?=\))|(?<=\{).*(?=\})
 	regex.format=lighter
-	alternate.row_count=5
-	alternate.color=#fbfdf9
 	
 	[level]
 	picture
 	pic=info->icons\level\info.png
 	pic2=error->icons\level\error.png
-	pic3=fatal->icons\level\fatal.png
-	pic4=debug->icons\level\debug.png
-	pic5=warn->icons\level\warn.png
 
 ### Formatter Order
 
