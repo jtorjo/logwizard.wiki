@@ -88,3 +88,8 @@ When going to position 1-9:
 - If you're going there for the first time, the existing position is copied. This works even if you're in another position. So, if you're going to position 2, and you were in the default position, the default position is copied into position 2. If you're going into position 2 from position 1, the position 1 is copied into position 2.
 - From there on, anything you do is saved within this position. To go back to the default position, just press the **Ctrl-1** to **Ctrl-9** hotkey again.
 - Note that in the `Status pane` (**Ctrl-S**), if you're in a Custom location, LogWizard will show you that in the status message
+
+## Column Formatting Toggles
+
+- **Ctrl-Shift-B** - toggles numbers base. By default, this is 10. It then goes to 16, 8, 2, and back to 10. This will instantly show the numbers in a different base.
+- **Ctrl-Shift-A** - toggles abbreviations ON/OFF. When ON, text is abbreviated according to the abbreviation rules (the `abb` format). When OFF, text is not abbreviated
