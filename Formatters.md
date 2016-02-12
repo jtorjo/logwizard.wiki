@@ -4,6 +4,21 @@ Your logs can look so much nicer now! The idea is for each cell to show, visuall
 
 That's what Column Formatters do. They take the information in each cell, and make it **pretty**.
 
+*** 
+
+* [Syntax](#syntax)
+  * [Example](#syntax-example)
+  * [Formatter Order](#formatter-order)
+  * [Instant Preview](#instant-preview)
+* [Available Formatters](#available-column-formatters)
+  * [cell](#cell)
+  * [format](#format)
+  * [picture](#picture)
+  * [.format properties](#format-properties)
+  * [.color properties](#color-properties)
+
+*** 
+
 ## Syntax 
 
 For a given log, you edit all the Custom Formatters at once. I've created a simple syntax, so the process is seamless and quite powerful:
@@ -171,12 +186,56 @@ Example:
 
 **Regex Formatting**
 
-`regex`
+* `regex.expr=<regex_expr>` - the regex_expression to match
+* `regex.format=<format>` - the format to apply to the regex. Note that at this time (1.8.1) - I only allow color to be specified. 
+* `regex2.expr=<regex_expr>` - same as above
+* `regex2.format=<format>` - same as above
+* `regex3.expr=<regex_expr>` - same as above
+* `regex3.format=<format>` - same as above
+* ... - you can have as many regexes as you want
+
+Example:
+
+	regex.expr=(?<=\[).*(?=\])|(?<=\().*(?=\))|(?<=\{).*(?=\})
+	regex.format=lighter
+	regex2.expr=(?<=")(?:\\.|[^"\\])*(?=")|(?<=')(?:\\.|[^'\\])*(?=')
+	regex2.format=darkviolet
+
+The above will show text in any brackets in a lighter color, and text in quotes in violet.
 
 **Abbreviations**
 
-`abb`
+Allows you to make text shorter, so that you can see more text. Note that this only applies to the text shown in the Current View. You will always see the full text in the Details pane.
 
+* `abb.find=<regex_to_find>` - the regex to find. _**You can use named regexes**_.
+* `abb.replace=<regex_to_replace_with>` 
+  - If you don't specify this, we simple remove the found regex from the text. 
+   - You can apply formatting to the replaced text. Anything between `["` and `"]` is formatting to be applied to the text in-between
+   - You can use named regexes for the replaced text.
+* `abb2.find=<regex_to_find>` - same as above
+* `abb2.replace=<regex_to_replace_with>` - same as above
+* `abb3.find=<regex_to_find>` - same as above
+* `abb3.replace=<regex_to_replace_with>` - same as above
+* ... - you can have as many abbreviations as possible
+
+Example 1:
+
+	abb.find=\{x=(?<x>\d*),y=(?<y>\d*),width=(?<w>\d*),height=(?<h>\d*)\}
+	abb.replace=["green"][["red/bold"]${x},["blue/italic"]${y},["violet/bold"]${w}/${h}["green"]]
+
+The above will 
+- find text like `{x=10,y=20,width=100,height=200}` and replace it with `[10,20,100/200]`. 
+- It will extra formatting, 
+  - the `[]` will be shown in green, 
+  - `x` is shown in bold/red, `y` is shown in blue/italic, 
+  - `width` and `height` are shown in bold/violet
+
+Example 2:
+
+	abb.find=^.*:(?<name>.*)\.xaml
+	abb.replace=["tahoma/red"]...["blue"]${name}
+
+The above will find any name ending in `.xaml`, and replace with `...` (tahoma/red) + the end part of the name is shown in blue.
 
 **Compare a number** against one or several values, and based on that, select its color
 
@@ -204,3 +263,23 @@ This will look for numbers like 'time 93 ms', 'time 352 ms'. Numbers:
 ***
 
 ### picture
+
+This replaces any cell starting with a given text with a given picture:
+
+* `pic=text->image` - if the cell's text starts with `text` (case-insensitive), it will show the given image
+* `pic2=text2->image2` - same as above
+* `pic3=text3->image3` - same as above
+* ... - you can have as many pictures as you wish
+* `align=<alignment>`. How to align the picture (`left`, `right` or `center`).
+
+Example:
+
+	picture
+	pic=info->icons\level\info.png
+	pic2=error->icons\level\error.png
+	pic3=fatal->icons\level\fatal.png
+	pic4=debug->icons\level\debug.png
+	pic5=warn->icons\level\warn.png
+	align=center
+
+
