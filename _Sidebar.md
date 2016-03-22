@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Introduction - on Codeproject](http://www.codeproject.com/Articles/1023815/LogWizard-a-Log-Viewer-that-is-easy-and-fun-to-use)
+* [Pretty Formatting - on Codeproject](http://www.codeproject.com/Articles/1078310/Log-Wizard-Make-your-Logs-Look-Pretty)
 * [Filtering Logs - on Codeproject](http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out)
 * [Notes - on Codeproject](http://www.codeproject.com/Articles/1039389/LogWizard-Talk-About-your-Logs)
 * [Event Logs - on Codeproject](http://www.codeproject.com/Articles/1073292/Log-Wizard-Viewing-Windows-Event-Logs-Can-Be-Fun)
