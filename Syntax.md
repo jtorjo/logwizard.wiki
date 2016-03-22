@@ -1,5 +1,11 @@
 # Log Syntax
 
+***
+
+As of version 1.8.15, Log Syntax now support [nlog/log4net syntax](loglibraries)
+
+***
+
 **The Log Syntax is the syntax of each line of your log. This is how we split each line into columns.**
 
 By default, LogWizard tries to automatically find the syntax of each line by parsing the file header. Most of the time, you should be fine.
