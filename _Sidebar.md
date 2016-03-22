@@ -3,6 +3,7 @@
 * [Filtering Logs - on Codeproject](http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out)
 * [Notes - on Codeproject](http://www.codeproject.com/Articles/1039389/LogWizard-Talk-About-your-Logs)
 * [Event Logs - on Codeproject](http://www.codeproject.com/Articles/1073292/Log-Wizard-Viewing-Windows-Event-Logs-Can-Be-Fun)
+* [Support for nlog / log4net](log_framework_support)
 * [Filters Syntax](Filters)
 * [Hotkeys](Hotkeys)
 * [Screenshots](Screenshots)
