@@ -14,9 +14,9 @@ First, when it comes to [syntax](Syntax), Log Wizard now recognizes both nlog an
 
 So, when you open a log file (Ctrl-O), you can click on "Edit", and paste your nlog/log4net syntax.
 
-Instead of
+Instead of Log Wizard syntax
 
-`time[0,' | '] level['',' | '] msg['']`
+`$time[0,' | '] $level['',' | '] $msg['']`
 
 you can now copy-paste your nlog/log4net syntax:
 
