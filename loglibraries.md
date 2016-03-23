@@ -1,6 +1,6 @@
 # Support for nlog / log4net
 
-As of version 1.8.15, Log Wizard enhanced support for nlog / log4net logging libraries. Of course, Log Wizard already supports a lot of log targets (different file formats, database, windows event logs, and the like). 
+As of version 1.8.15, **Log Wizard** has enhanced support for nlog / log4net logging libraries. Of course, Log Wizard already supports a lot of log targets (different file formats, database, windows event logs, and the like). 
 
 However, when first you first view a log in **Log Wizard**, depending on its syntax (how you write each piece of information into it), it can be sometimes a bit difficult to accurately describe it so Log Wizard shows it correctly from the get-go.
 
