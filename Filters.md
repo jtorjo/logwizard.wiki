@@ -2,19 +2,18 @@
 
 At the core of Log Wizard is the concept of a `View`. The `View` is just what the name suggests - a filtered subset of the existing log (file) that you are looking at.
 
-A View is a combination of Filters, each yielding some information.
-The Filters are OR-ed, and all the lines that match them are shown in the View.
-The first filter that matches gives the color of the line - it's a very easy way to distinguish the importance of each information.
+A View is a combination of Filters, each yielding some information. Filters in a View:
+- are matched _top-down_, and 
+- the first filter that matches will decide the **color** of the line (this also means...)
+- the Filters are OR-ed - if any filter matches, it will be shown in the current View.
 
-When you open a log for the first time, Log Wizard will create a _default view_, which initially contains all rows. You can filter information in a lot of ways. Some are described [here](http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out)
+When you open a log for the first time, Log Wizard will create a _default view_, which initially contains all of the log. You can filter information in a lot of ways. Some are described [here](http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out)
 
 Following, I will describe how you can Edit the Filters you've created.
 
 # Editing Filters 
 
-To Edit the filters in the current View, first make sure the Filter Pane is shown (if it's not shown, toggle it on with `Alt-F` hotkey). When you drag-and-drop your first log file, it will have no views. The current View will show ALL lines. At this point, you'll want to filter what messages you want to see in this View.
-
-You can add as many Filters as you want. 
+To Edit the filters in the current View, first make sure the Filter Pane is shown (if it's not shown, toggle it on with `Alt-F` hotkey). 
 
 Filters 
 - are matched _top-down_, and 
@@ -24,7 +23,7 @@ Filters
 To add/remove filters, you have the '+' and '-' buttons. Each Filter can consist of several lines. Each line can be:
 - a condition that needs to match
 - extra information about the filter (such as, color or if case-insensitive) 
-- a comment (starts with #, it's ignored)
+- a comment (starts with `#`, it's ignored)
 
 In order for the filter to match, _all conditions must yield true_. So, within a filter, conditions are AND-ed. This also answers the question - what if I want my filters AND-ed? Simple, just make a new filter, and add there all the conditions you want AND-ed.
 
