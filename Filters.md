@@ -1,3 +1,15 @@
+# View = a Collection of Filters
+
+At the core of Log Wizard is the concept of a `View`. The `View` is just what the name suggests - a filtered subset of the existing log (file) that you are looking at.
+
+A View is a combination of Filters, each yielding some information.
+The Filters are OR-ed, and all the lines that match them are shown in the View.
+The first filter that matches gives the color of the line - it's a very easy way to distinguish the importance of each information.
+
+When you open a log for the first time, Log Wizard will create a _default view_, which initially contains all rows. You can filter information in a lot of ways. Some are described [here](http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out)
+
+Following, I will describe how you can Edit the Filters you've created.
+
 # Editing Filters 
 
 To Edit the filters in the current View, first make sure the Filter Pane is shown (if it's not shown, toggle it on with `Alt-F` hotkey). When you drag-and-drop your first log file, it will have no views. The current View will show ALL lines. At this point, you'll want to filter what messages you want to see in this View.
