@@ -2,12 +2,16 @@
 
 At the core of Log Wizard is the concept of a `View`. The `View` is just what the name suggests - a filtered subset of the existing log (file) that you are looking at.
 
-A View is a combination of Filters, each yielding some information. Filters in a View:
+A View is a combination of Filters, each yielding some information. 
+
+When you open a log for the first time, Log Wizard will create a _default view_, which initially contains all of the log. You can filter information in a lot of ways. Some are [described here](http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out)
+
+# Filters 
+
+Filters in a View:
 - are matched _top-down_, and 
 - the first filter that matches will decide the **color** of the line (this also means...)
-- the Filters are OR-ed - if any filter matches, it will be shown in the current View.
-
-When you open a log for the first time, Log Wizard will create a _default view_, which initially contains all of the log. You can filter information in a lot of ways. Some are described [here](http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out)
+- the Filters are OR-ed - if any filter matches, the line will be shown in the current View.
 
 Following, I will describe how you can Edit the Filters you've created.
 
@@ -15,12 +19,7 @@ Following, I will describe how you can Edit the Filters you've created.
 
 To Edit the filters in the current View, first make sure the Filter Pane is shown (if it's not shown, toggle it on with `Alt-F` hotkey). 
 
-Filters 
-- are matched _top-down_, and 
-- the first filter that matches will decide the **color** of the line (this also means...)
-- the Filters are OR-ed - if any filter matches, it will be shown in the current View.
-
-To add/remove filters, you have the '+' and '-' buttons. Each Filter can consist of several lines. Each line can be:
+To add/remove filters, you have the `+` and `-` buttons. Each Filter can consist of several lines. Each line can be:
 - a condition that needs to match
 - extra information about the filter (such as, color or if case-insensitive) 
 - a comment (starts with `#`, it's ignored)
