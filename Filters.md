@@ -10,7 +10,7 @@ When you open a log for the first time, Log Wizard will create a _default view_,
 
 Filters in a View:
 - are matched _top-down_, and 
-- the first filter that matches will decide the **color** of the line (this also means...)
+- the first filter that matches will decide the **color** of the line (if the filter dictates the full line color)
 - the Filters are OR-ed - if any filter matches, the line will be shown in the current View.
 
 Following, I will describe how you can Edit the Filters you've created.
