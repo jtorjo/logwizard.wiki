@@ -2,7 +2,7 @@
 
 The latest and greatest feature coming to Log Wizard 1.9
 
-[Snoop Around](https://github.com/jtorjo/logwizard/blob/master/src/images/snoop01.png)
+![Snoop Around](https://github.com/jtorjo/logwizard/blob/master/src/images/snoop01.png)
 
 On any column except Message/Date/Time/Line, you can extremely easy **snoop around**:
 - Just click on the small down arrow present on the left down side of the cell
@@ -14,3 +14,12 @@ It's that simple! In addition to the above:
 - Those columns that are filtered (snooped), are shown in a different icon, so you can easily see which is column is filtered and which not
 - You can easily enable or disable a filter (snoop). Just move the mouse close to your snoop, and an extra small button will appear: _a filter_. Click on it to enable/disable the filter
 - Not sure what you filtered (snooped) by? Just click on the small down arrow, and it will show you. You can even modify that, re-click **Run**, and it automatically gets re-applied.
+
+Below, you can see how to further snoop in addition to the first snoop (Level = Warning or Error):
+
+![Snoop Around](https://github.com/jtorjo/logwizard/blob/master/src/images/snoop02.png)
+
+And finally, the results
+
+![Snoop Around](https://github.com/jtorjo/logwizard/blob/master/src/images/snoop03.png)
+
