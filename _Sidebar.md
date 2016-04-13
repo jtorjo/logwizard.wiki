@@ -6,6 +6,7 @@
 * [Event Logs - on Codeproject](http://www.codeproject.com/Articles/1073292/Log-Wizard-Viewing-Windows-Event-Logs-Can-Be-Fun)
 * [Support for nlog / log4net](loglibraries)
 * [Filters Syntax](Filters)
+* [Snoop Around (1.9+)](Snoop)
 * [Hotkeys](Hotkeys)
 * [Screenshots](Screenshots)
 * [Log Syntax](Syntax)
