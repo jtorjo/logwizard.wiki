@@ -2,6 +2,8 @@
 
 The latest and greatest feature coming to Log Wizard 1.9
 
+[Snoop Around](https://github.com/jtorjo/logwizard/blob/master/src/images/snoop01.png)
+
 On any column except Message/Date/Time/Line, you can extremely easy **snoop around**:
 - Just click on the small down arrow present on the left down side of the cell
 - This will look around 100000 rows, gather all available unique values and present them to you
