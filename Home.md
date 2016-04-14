@@ -12,9 +12,10 @@ My focus has been on ease of use from the get go. When using LogWizard, most thi
 
 Read about **LogWizard** on on <a href="http://www.codeproject.com" target="_blank">CodeProject</a> : 
 * <a href="http://www.codeproject.com/Articles/1023815/LogWizard-a-Log-Viewer-that-is-easy-and-fun-to-use" target="_blank">General (Introduction)</a> 
-* <a href="http://www.codeproject.com/Articles/1078310/Log-Wizard-Make-your-Logs-Look-Pretty" target="_blank">Pretty Formatting</a> (2nd Best C# Article/Feb 2016)
+* <a href="http://www.codeproject.com/Articles/1078310/Log-Wizard-Make-your-Logs-Look-Pretty" target="_blank"><b>Pretty Formatting</b></a> (2nd Best C# Article/Feb 2016)
 * <a href="http://www.codeproject.com/Articles/1045528/LogWizard-Filter-your-Logs-Inside-out" target="_blank">Easy creation of Filters/Views</a> 
 * <a href="http://www.codeproject.com/Articles/1039389/LogWizard-Talk-About-your-Logs" target="_blank">Create/Share Notes on Logs</a>
+* <a href="http://www.codeproject.com/Articles/1073292/Log-Wizard-Viewing-Windows-Event-Logs-Can-Be-Fun" target="_blank">Windows Event Logs</a>
 
 ***
 
@@ -23,6 +24,8 @@ My team and I have created a rather large piece of software that is running on t
 Here are some of LogWizard's features:
 - **Easy to filter information** - easy to create filters, easy to turn on/off, easy to copy/paste/modify.
   - As of 1.9, I've added another way to easily filter: [Snoop Around](Snoop)
+- [**Pretty Formatting! (v1.8+)**](http://www.codeproject.com/Articles/1078310/Log-Wizard-Make-your-Logs-Look-Pretty) - You can have the information that matters to you most to just stand out of the crowd!
+- [**nlog / log4net Enhanced Support**](https://github.com/jtorjo/logwizard/wiki/loglibraries) - It guesses the log (file/database) syntax from the nlog/log4net .config files
 - **Coloring** - allow a filter to have a certain color - allow you visually identify important information (color-the-full-line or color just-what-matches). You can already see coloring in action in the first image above.
 - **Easy to switch** from "My filtered view" to the "Full log" and back (**Alt-L**).
 - **Easy to switch** between logs. All logs you open are kept in History. Switching between them is bliss - **Ctrl-H**.
