@@ -22,6 +22,7 @@ My team and I have created a rather large piece of software that is running on t
 
 Here are some of LogWizard's features:
 - **Easy to filter information** - easy to create filters, easy to turn on/off, easy to copy/paste/modify.
+  - As of 1.9, I've added another way to easily filter: [Snoop Around](Snoop)
 - **Coloring** - allow a filter to have a certain color - allow you visually identify important information (color-the-full-line or color just-what-matches). You can already see coloring in action in the first image above.
 - **Easy to switch** from "My filtered view" to the "Full log" and back (**Alt-L**).
 - **Easy to switch** between logs. All logs you open are kept in History. Switching between them is bliss - **Ctrl-H**.
